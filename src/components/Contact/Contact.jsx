@@ -84,6 +84,14 @@ export default function Contact() {
                                 <div className="ml-4 text-md tracking-wide font-semibold w-40">
                                     info@acme.org
                                 </div>
+
+
+
+
+
+
+
+                                
                             </div>
                         </div>
 
