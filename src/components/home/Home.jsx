@@ -1,5 +1,10 @@
  import { Link } from "react-router-dom";
- export default function Home() {
+import Button from "../Button";
+ 
+ export default function Home({heading}) {
+    const handleClick = () => {
+        console.log("Button clicked!");
+    }
   return (
    <>
     <div className="mx-auto w-full max-w-7xl">
@@ -10,6 +15,9 @@
                             Download Now
                             <span className="hidden sm:block text-4xl">Lorem Ipsum</span>
                         </h2>
+                        <Button onClick={handleClick} className="bg-purple-600 rounded-r-full hover:bg-red-600 text-white font-bold py-3 px-6 rounded-lg mt-3 hover:bg-purple-500 transition ease-in-out duration-300">
+                            Download Now
+                        </Button>
 
                         <Link
                             className="inline-flex text-white items-center px-6 py-3 font-medium bg-orange-700 rounded-lg hover:opacity-75"

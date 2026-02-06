@@ -7,22 +7,23 @@ import Navbar from "./components/header/Navbar"
 import Home from "./components/home/Home";
 import Contact from "./components/Contact/Contact";
 import Github from "./components/Github/Github";
-import Timer from "./components/Clock/Timer";
 
 
 export default function App() {
+   const download = () => {
+        alert("Download button clicked!");
+    } 
+  const name = "Ehtisham";
   return (
     <>
        <Navbar/>
     <Routes>
     
-      <Route path="/" element={<Home/>}/> 
-      <Route path="/about" element={<About/>}/>
+      <Route path="/" element={<Home  />} /> 
+      <Route path="/about" element={<About />} />
       <Route path="/contact" element={<Contact/>}/>
       <Route path="/github" element={<Github/>}/>
     </Routes>
-       <Timer/>
-   
     <Footer/>
 
     </>
