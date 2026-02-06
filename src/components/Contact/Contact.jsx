@@ -1,3 +1,5 @@
+import Button from "../Button";
+
 export default function Contact() {
   return (
     <div>
@@ -9,6 +11,8 @@ export default function Contact() {
                             <h1 className="text-3xl sm:text-4xl text-gray-800 font-extrabold tracking-tight">
                                 Get in touch: 
                             </h1>
+
+                            <Button>call me</Button>
                             <p className="text-normal text-lg sm:text-xl font-medium text-gray-600 mt-2">
                                 Fill in the form to start a conversation
                             </p>
@@ -91,7 +95,7 @@ export default function Contact() {
 
 
 
-                                
+
                             </div>
                         </div>
 
